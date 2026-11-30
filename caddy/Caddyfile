@@ -22,3 +22,10 @@ habits.{$APPS_DOMAIN} {
 	import padrao
 	reverse_proxy habits-web:80
 }
+
+# Amigo Secreto — repositório AlexcrGomes/AmigoSecreto, serviço frontend com apelido amigo-web
+# (o nginx do app escuta na 8080)
+amigo.{$APPS_DOMAIN} {
+	import padrao
+	reverse_proxy amigo-web:8080
+}
