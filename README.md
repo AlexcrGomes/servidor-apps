@@ -7,6 +7,7 @@ HTTPS automático:
 | App | Endereço | Repositório |
 |-----|----------|-------------|
 | Habits | `https://habits.<nome>.duckdns.org` | [AlexcrGomes/habitsapp](https://github.com/AlexcrGomes/habitsapp) |
+| Amigo Secreto | `https://amigo.<nome>.duckdns.org` | [AlexcrGomes/AmigoSecreto](https://github.com/AlexcrGomes/AmigoSecreto) |
 
 Este repositório tem só a parte comum: o proxy HTTPS (**Caddy**), a rede Docker `proxy` e a
 preparação do servidor. Cada app tem o seu próprio repositório e o seu próprio deploy.
