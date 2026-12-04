@@ -29,3 +29,10 @@ amigo.{$APPS_DOMAIN} {
 	import padrao
 	reverse_proxy amigo-web:8080
 }
+
+# No Verde — repositório AlexcrGomes/NoVerde, serviço web com apelido noverde-web
+# (o Caddy do app escuta na 8080, em HTTP; o IP do cliente é repassado no X-Forwarded-For)
+noverde.{$APPS_DOMAIN} {
+	import padrao
+	reverse_proxy noverde-web:8080
+}
